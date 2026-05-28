@@ -1,0 +1,78 @@
+<section id="ecossistema-fambissa" style="background-color: #0c111d; color: #ffffff; padding: 80px 20px; font-family: 'Inter', Arial, sans-serif;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        
+        <div style="text-align: center; margin-bottom: 60px;">
+            <span style="color: #007BFF; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; font-size: 14px; display: block; margin-bottom: 10px;">Ecossistema Integrado</span>
+            <h2 style="font-size: 36px; margin: 0 0 20px 0; font-weight: 800; color: #ffffff;">Uma Pool de Ativos, Três Pilares de Impacto</h2>
+            <p style="color: #94a3b8; max-width: 700px; margin: 0 auto; font-size: 16px; line-height: 1.6;">
+                A Fambissa otimiza a sua operação através de uma pool centralizada de motoristas credenciados, treinados e rastreados por GPS, gerando receita sustentável 24/7 e gerando valor social para Moçambique.
+            </p>
+        </div>
+
+        <div style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 1px solid #334155; border-radius: 16px; padding: 30px; text-align: center; margin-bottom: 50px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+            <div style="display: inline-block; background-color: rgba(0, 123, 255, 0.1); color: #007BFF; padding: 8px 16px; border-radius: 50px; font-weight: 600; font-size: 14px; margin-bottom: 15px;">
+                ⚡ O Coração da Operação
+            </div>
+            <h3 style="margin: 0 0 10px 0; font-size: 22px; color: #ffffff;">Pool de Motoristas Centralizada</h3>
+            <p style="margin: 0; color: #cbd5e1; font-size: 15px;">Profissionais rigorosamente auditados · Rastreamento em tempo real via GPS · Formação contínua</p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center;">
+            
+            <div style="flex: 1; min-width: 300px; max-width: 380px; background-color: #1a2333; border: 1px solid #2e3d56; border-radius: 12px; padding: 30px; display: flex; flex-direction: column; transition: transform 0.3s ease;">
+                <div style="font-size: 32px; margin-bottom: 20px;">💼</div>
+                <h4 style="font-size: 20px; margin: 0 0 5px 0; color: #ffffff;">Braço 1 — Comercial</h4>
+                <span style="color: #007BFF; font-size: 13px; font-weight: 600; text-transform: uppercase; margin-bottom: 20px; display: block;">Condução Substituta & Corporativo</span>
+                
+                <ul style="list-style: none; padding: 0; margin: 0; flex-grow: 1;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Motorista substituto:</strong> Retorno seguro pós-consumo ou fadiga.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Motorista por hora / dia:</strong> À sua disposição para agendas complexas.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Chauffeur corporativo:</strong> Soluções de mobilidade para executivos.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Transfer pós-evento:</strong> Logística segura para casamentos e festas.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Serviço VIP / concierge:</strong> Atendimento premium personalizado.</li>
+                    <li style="padding: 10px 0; color: #e2e8f0; font-size: 15px;">🔹 <strong>Transporte jovens / idosos:</strong> Cuidado dedicado para a sua família.</li>
+                </ul>
+            </div>
+
+            <div style="flex: 1; min-width: 300px; max-width: 380px; background-color: #1a2333; border: 1px solid #007BFF; border-radius: 12px; padding: 30px; display: flex; flex-direction: column; position: relative; box-shadow: 0 4px 20px rgba(0, 123, 255, 0.15);">
+                <div style="position: absolute; top: -12px; right: 20px; background-color: #007BFF; color: #ffffff; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 700; text-transform: uppercase;">Operação Diurna</div>
+                <div style="font-size: 32px; margin-bottom: 20px;">🚗</div>
+                <h4 style="font-size: 20px; margin: 0 0 5px 0; color: #ffffff;">Braço 2 — Automotivo</h4>
+                <span style="color: #10b981; font-size: 13px; font-weight: 600; text-transform: uppercase; margin-bottom: 20px; display: block;">Serviços Complementares</span>
+                
+                <ul style="list-style: none; padding: 0; margin: 0; flex-grow: 1;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Pick-up para oficina:</strong> Levamos e recolhemos o seu carro na manutenção.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Lavagem / detailing:</strong> Gestão de estética automóvel sem sair de casa.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Assistência em estrada:</strong> Suporte operacional em imprevistos.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Clube de benefícios:</strong> Vantagens exclusivas para clientes frequentes.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Parcerias com seguradoras:</strong> Integração com apólices de assistência.</li>
+                    <li style="padding: 10px 0; color: #e2e8f0; font-size: 15px;">🔹 <strong>Parcerias com restaurantes/bares:</strong> Ativações integradas de regresso seguro.</li>
+                </ul>
+            </div>
+
+            <div style="flex: 1; min-width: 300px; max-width: 380px; background-color: #1a2333; border: 1px solid #2e3d56; border-radius: 12px; padding: 30px; display: flex; flex-direction: column; transition: transform 0.3s ease;">
+                <div style="font-size: 32px; margin-bottom: 20px;">🌱</div>
+                <h4 style="font-size: 20px; margin: 0 0 5px 0; color: #ffffff;">Braço 3 — Social</h4>
+                <span style="color: #a855f7; font-size: 13px; font-weight: 600; text-transform: uppercase; margin-bottom: 20px; display: block;">Responsabilidade & Cidadania</span>
+                
+                <ul style="list-style: none; padding: 0; margin: 0; flex-grow: 1;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Formação de motoristas:</strong> Elevação do padrão profissional local.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Educação rodoviária escolar:</strong> Consciencialização desde a base.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Workshops primeiros socorros:</strong> Equipas preparadas para emergências.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Programa Jovem Motorista:</strong> Inserção de novos talentos no mercado.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #2e3d56; color: #e2e8f0; font-size: 15px;">🔹 <strong>Empoderamento feminino:</strong> Inclusão ativa de motoristas mulheres.</li>
+                    <li style="padding: 10px 0; color: #e2e8f0; font-size: 15px;">🔹 <strong>Campanha Zero Álcool:</strong> Atuação direta na redução de sinistros em Moçambique.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="https://wa.me/258840000000?text=Ol%C3%A1%20Fambissa%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20vosso%20ecossistema%20de%20servi%C3%A7os." 
+               style="display: inline-block; background-color: #007BFF; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; font-weight: 600; font-size: 16px; transition: background-color 0.3s;">
+               Explorar Soluções Corporativas & Parcerias
+            </a>
+        </div>
+
+    </div>
+</section>
